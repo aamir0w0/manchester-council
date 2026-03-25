@@ -139,11 +139,10 @@ function Header({ currentPage, setPage }) {
             <button
               key={link.page}
               onClick={() => setPage(link.page)}
-              className={`flex items-center gap-2 px-4 py-2 rounded text-sm font-medium transition-all duration-200 ${
-                currentPage === link.page
-                  ? "bg-[#c8102e] text-white"
-                  : "text-gray-300 hover:bg-white/10 hover:text-white"
-              }`}
+              className={`flex items-center gap-2 px-4 py-2 rounded text-sm font-medium transition-all duration-200 ${currentPage === link.page
+                ? "bg-[#c8102e] text-white"
+                : "text-gray-300 hover:bg-white/10 hover:text-white"
+                }`}
             >
               <i className={`fa-solid ${link.icon} text-xs`} />
               {link.label}
@@ -180,9 +179,8 @@ function Header({ currentPage, setPage }) {
               <button
                 key={link.page}
                 onClick={() => { setPage(link.page); setMenuOpen(false); }}
-                className={`flex items-center gap-3 px-4 py-3 rounded text-sm font-medium text-left transition-all ${
-                  currentPage === link.page ? "bg-[#c8102e] text-white" : "text-gray-300 hover:bg-white/10"
-                }`}
+                className={`flex items-center gap-3 px-4 py-3 rounded text-sm font-medium text-left transition-all ${currentPage === link.page ? "bg-[#c8102e] text-white" : "text-gray-300 hover:bg-white/10"
+                  }`}
               >
                 <i className={`fa-solid ${link.icon} w-4`} />
                 {link.label}
@@ -610,9 +608,8 @@ function ContactPage() {
                   <li key={item}>
                     <a
                       href="#"
-                      className={`flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium transition-colors ${
-                        i === 0 ? "bg-[#c8102e]/20 text-[#c8102e] border-l-2 border-[#c8102e]" : "text-gray-400 hover:text-white hover:bg-white/5"
-                      }`}
+                      className={`flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium transition-colors ${i === 0 ? "bg-[#c8102e]/20 text-[#c8102e] border-l-2 border-[#c8102e]" : "text-gray-400 hover:text-white hover:bg-white/5"
+                        }`}
                     >
                       {item}
                     </a>
@@ -766,11 +763,10 @@ function AccessibilityPage() {
               <button
                 key={t.key}
                 onClick={() => setSelectedTheme(t.key)}
-                className={`px-5 py-3 rounded-lg text-sm font-bold border-2 transition-all ${
-                  selectedTheme === t.key
-                    ? "border-[#c8102e] ring-2 ring-[#c8102e]/40"
-                    : "border-white/20 hover:border-white/40"
-                }`}
+                className={`px-5 py-3 rounded-lg text-sm font-bold border-2 transition-all ${selectedTheme === t.key
+                  ? "border-[#c8102e] ring-2 ring-[#c8102e]/40"
+                  : "border-white/20 hover:border-white/40"
+                  }`}
                 style={{ backgroundColor: t.bg, color: t.text }}
               >
                 {t.label}
